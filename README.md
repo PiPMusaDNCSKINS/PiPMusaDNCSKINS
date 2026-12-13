@@ -34,6 +34,25 @@
   </tr>
 </table>
 <p align="center">
+
+  <table>
+  <tr>
+    <td>
+      <img width="380" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_render_6_by_shiningstar33_dg0nqnz-375w-2x.png" alt="HP Pip" />
+    </td>
+    <td align="center">
+      <p style="font-family: cursive; font-size: 20px; line-height: 1.7; color: #ff69b4;">
+        ♡Teenage demon, baby, I'm in love with you<br>
+        There's nowhere in this world I'd rather be<br>
+        Than right here next to you♡<br><br>
+        ♡We were up 'til dawn, I couldn't stop yawning<br>
+        I'll never get that feeling again (never get that feeling again)<br>
+        It's funny how this old dead piece of land<br>
+        Makes us feel so alive!♡
+      </p>
+    </td>
+  </tr>
+</table>
   <img src="https://komarev.com/ghpvc/?username=PiPMusaDNCSKINS&label=piplings&color=ff69b4&style=for-the-badge" alt="piplings" />
 </p>
 <p align="center">
