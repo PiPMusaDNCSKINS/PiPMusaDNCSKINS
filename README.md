@@ -45,4 +45,6 @@
   &nbsp;&nbsp;
   <img width="80" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/imagen_2026-12-13_015806336.png"
     
-<img width="1280" height="450" alt="image" src="https://github.com/user-attachments/assets/fa2faca9-a65f-438e-93ec-61f10fe2b3af" />
+<p align="center">
+  <img width="100%" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/2799152_937d5.png" alt="image" />
+</p>
