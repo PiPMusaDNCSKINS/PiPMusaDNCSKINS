@@ -19,25 +19,9 @@
 </details>
 
 
-  <table>
-  <tr>
-    <td align="center">
-      <img width="250" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/pony-town-Santa%20hp-pip-color%20🎄PLSPLS!-boop-sit-padded-6x.gif" alt="HP Pip" />
-    </td>
-    <td align="center">
-      <a href="https://colormytree.me/2026/01M8WFSKRFXX2KZE48TH6MMRDA">
-        <b>✨ please color my tree!! thank you ✨</b>
-      </a>
-    </td>
-    <td align="center">
-      <img width="250" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/pony-town-christmas%20terrance_oc_color🎄-boop-sit-padded-toy361-6x.gif" alt="Terrance" />
-    </td>
-  </tr>
-</table>
+ <img width="350" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_render_6_by_shiningstar33_dg0nqnz-375w-2x.png" alt="Pip" align="left" />
 
-<img width="320" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_render_6_by_shiningstar33_dg0nqnz-375w-2x.png" alt="Pip" align="left" />
-
-<img width="680" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/image.png" alt="Lyrics" align="right" />
+<img width="600" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/image.png" alt="Lyrics" align="right" />
 
 <br clear="all">
 
