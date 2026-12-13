@@ -19,7 +19,7 @@
 </details>
 
 
- <img width="350" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_render_6_by_shiningstar33_dg0nqnz-375w-2x.png" alt="Pip" align="left" />
+ <img width="280" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_render_6_by_shiningstar33_dg0nqnz-375w-2x.png" alt="Pip" align="left" />
 
 <img width="600" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/image.png" alt="Lyrics" align="right" />
 
