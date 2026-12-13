@@ -18,7 +18,7 @@
 
 </details>
 
-<table>
+
   <tr>
     <td align="center">
       <img width="250" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/pony-town-Santa%20hp-pip-color%20🎄PLSPLS!-boop-sit-padded-6x.gif" alt="HP Pip" />
