@@ -35,13 +35,13 @@
   </tr>
 </table>
 
-<table>
+HTML<table>
   <tr>
     <td>
-      <img width="400" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_render_6_by_shiningstar33_dg0nqnz-375w-2x.png" alt="Pip" />
+      <img width="320" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_render_6_by_shiningstar33_dg0nqnz-375w-2x.png" alt="Pip" />
     </td>
     <td>
-      <img width="500" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/image.png" alt="Lyrics" />
+      <img width="700" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/image.png" alt="Lyrics" />
     </td>
   </tr>
 </table>
