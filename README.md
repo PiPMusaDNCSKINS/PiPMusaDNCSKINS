@@ -35,6 +35,15 @@
   </tr>
 </table>
 
-
+<table>
+  <tr>
+    <td>
+      <img width="400" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_render_6_by_shiningstar33_dg0nqnz-375w-2x.png" alt="Pip" />
+    </td>
+    <td>
+      <img width="500" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/image.png" alt="Lyrics" />
+    </td>
+  </tr>
+</table>
 
 <img width="1000" height="336" alt="image" src="https://github.com/user-attachments/assets/1b4d05b5-d6bb-4e4c-9e74-336e2b6bf3b9" />
