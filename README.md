@@ -14,6 +14,7 @@
 💗 if you see me alone, feel free to interact :,3 i’m waiting for people who wanna talk 💗<br><br>
 💘 any ships interactions are fine! i’m a multishipper so dw :D! 💘<br><br>
 🎭 you’ll probably see me in roleplays 🎭
+⚠️dont ask for nitro!!-only give it to friends⚠️
 </p>
 
 </details>
