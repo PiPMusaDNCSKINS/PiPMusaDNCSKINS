@@ -45,10 +45,16 @@
       ♡Teenage demon, baby, I'm in love with you<br>
       There's nowhere in this world I'd rather be<br>
       Than right here next to you♡<br><br>
+
       ♡We were up 'til dawn, I couldn't stop yawning<br>
       I'll never get that feeling again (never get that feeling again)<br>
       It's funny how this old dead piece of land<br>
       Makes us feel so alive!♡<br><br>
+
+      Teenage demon, baby, I'm in love with you<br>
+      There's nowhere in this world I'd rather be<br>
+      Than right here next to you<br><br>
+
       <i>-teenage demon baby by foxy shazam!</i>
     </td>
   </tr>
