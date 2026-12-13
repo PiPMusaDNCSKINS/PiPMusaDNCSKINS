@@ -48,7 +48,6 @@
 
 <br clear="all">
 
-<!-- Imagen grande debajo -->
 <p align="center">
-  <img width="700" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/2799152_937d5.png" alt="image" />
+  <img width="100%" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/2799152_937d5.png" alt="image" />
 </p>
