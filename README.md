@@ -19,6 +19,7 @@
 </details>
 
 
+  <table>
   <tr>
     <td align="center">
       <img width="250" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/pony-town-Santa%20hp-pip-color%20🎄PLSPLS!-boop-sit-padded-6x.gif" alt="HP Pip" />
@@ -33,15 +34,7 @@
     </td>
   </tr>
 </table>
-<p align="center">
-</table>
-  <table>
-  <tr>
-    <td>
-      <img width="380" <table>
-  <tr>
-    <td>
-      <img width="350" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_render_6_by_shiningstar33_dg0nqnz-375w-2x.png" alt="Pip" />
+src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_render_6_by_shiningstar33_dg0nqnz-375w-2x.png" alt="Pip" />
     </td>
     <td align="center" style="font-family: 'Brush Script MT', 'Segoe Script', cursive; font-size: 18px; line-height: 1.6;">
       ♡Teenage demon, baby, I'm in love with you<br>
