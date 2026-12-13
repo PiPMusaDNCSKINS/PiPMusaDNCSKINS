@@ -34,7 +34,7 @@
   </tr>
 </table>
 <p align="center">
-
+</table>
   <table>
   <tr>
     <td>
