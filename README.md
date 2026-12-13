@@ -36,29 +36,5 @@
 </table>
 
 
-<table>
-  <tr>
-    <td>
-      <img width="350" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_render_6_by_shiningstar33_dg0nqnz-375w-2x.png" alt="Pip" />
-    </td>
-    <td align="center" style="font-family: 'Brush Script MT', 'Segoe Script', cursive; font-size: 18px; line-height: 1.6;">
-      ♡Teenage demon, baby, I'm in love with you<br>
-      There's nowhere in this world I'd rather be<br>
-      Than right here next to you♡<br><br>
-
-      ♡We were up 'til dawn, I couldn't stop yawning<br>
-      I'll never get that feeling again (never get that feeling again)<br>
-      It's funny how this old dead piece of land<br>
-      Makes us feel so alive!♡<br><br>
-
-      Teenage demon, baby, I'm in love with you<br>
-      There's nowhere in this world I'd rather be<br>
-      Than right here next to you<br><br>
-
-      <i>-teenage demon baby by foxy shazam!</i>
-    </td>
-  </tr>
-</table>
-
 
 <img width="1000" height="336" alt="image" src="https://github.com/user-attachments/assets/1b4d05b5-d6bb-4e4c-9e74-336e2b6bf3b9" />
