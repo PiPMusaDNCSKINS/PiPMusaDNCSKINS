@@ -22,5 +22,20 @@
   <img width="950" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/imagen_2026-12-13_025815699.png" alt="Teenage Demon Baby" />
 </p>
 
+<table>
+  <tr>
+    <td align="center">
+      <img width="250" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/pony-town-Santa%20hp-pip-color%20🎄PLSPLS!-boop-sit-padded-6x.gif" alt="HP Pip" />
+    </td>
+    <td align="center">
+      <a href="https://colormytree.me/2026/01M8WFSKRFXX2KZE48TH6MMRDA">
+        <b>✨ please color my tree!! thank you ✨</b>
+      </a>
+    </td>
+    <td align="center">
+      <img width="250" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/pony-town-christmas%20terrance_oc_color🎄-boop-sit-padded-toy361-6x.gif" alt="Terrance" />
+    </td>
+  </tr>
+</table>
 
 <img width="1000" height="336" alt="image" src="https://github.com/user-attachments/assets/1b4d05b5-d6bb-4e4c-9e74-336e2b6bf3b9" />
