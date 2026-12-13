@@ -18,7 +18,9 @@
 
 </details>
 
-<img width="700" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/imagen_2026-12-13_025815699.png" alt="Teenage Demon Baby" />
+<p align="center">
+  <img width="950" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/imagen_2026-12-13_025815699.png" alt="Teenage Demon Baby" />
+</p>
 
 
 <img width="1000" height="336" alt="image" src="https://github.com/user-attachments/assets/1b4d05b5-d6bb-4e4c-9e74-336e2b6bf3b9" />
