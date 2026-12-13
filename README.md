@@ -34,7 +34,12 @@
     </td>
   </tr>
 </table>
-src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_render_6_by_shiningstar33_dg0nqnz-375w-2x.png" alt="Pip" />
+
+
+<table>
+  <tr>
+    <td>
+      <img width="350" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_render_6_by_shiningstar33_dg0nqnz-375w-2x.png" alt="Pip" />
     </td>
     <td align="center" style="font-family: 'Brush Script MT', 'Segoe Script', cursive; font-size: 18px; line-height: 1.6;">
       ♡Teenage demon, baby, I'm in love with you<br>
@@ -48,5 +53,6 @@ src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/hellpark_pip_re
     </td>
   </tr>
 </table>
+
 
 <img width="1000" height="336" alt="image" src="https://github.com/user-attachments/assets/1b4d05b5-d6bb-4e4c-9e74-336e2b6bf3b9" />
