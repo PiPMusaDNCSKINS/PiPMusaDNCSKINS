@@ -38,4 +38,11 @@
   </tr>
 </table>
 
+<p align="center">
+  <img width="80" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/imagen_2026-12-13_015806336.png" alt="left" />
+  &nbsp;&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=PiPMusaDNCSKINS&label=piplings&color=ff69b4&style=for-the-badge" alt="piplings" />
+  &nbsp;&nbsp;
+  <img width="80" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/imagen_2026-12-13_015806336.png"
+
 <img width="1000" height="336" alt="image" src="https://github.com/user-attachments/assets/1b4d05b5-d6bb-4e4c-9e74-336e2b6bf3b9" />
