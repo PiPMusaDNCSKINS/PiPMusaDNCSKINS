@@ -43,8 +43,12 @@
   &nbsp;&nbsp;
   <img src="https://komarev.com/ghpvc/?username=PiPMusaDNCSKINS&label=piplings&color=ff69b4&style=for-the-badge" alt="piplings" />
   &nbsp;&nbsp;
-  <img width="80" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/imagen_2026-12-13_015806336.png"
-    
+  <img width="80" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/imagen_2026-12-13_015806336.png" alt="right" />
+</p>
+
+<br clear="all">
+
+<!-- Imagen grande debajo -->
 <p align="center">
-  <img width="100%" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/2799152_937d5.png" alt="image" />
+  <img width="700" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/2799152_937d5.png" alt="image" />
 </p>
